@@ -8,31 +8,30 @@ The project is intended for an AI Agent that with the help of Python and Blender
 
 ## The idea
 
-I did not like the key layout with the `+`, `Enter` and 
-`0` key, so i made them into big buttons each.
+I did not like the key layout with the `+`, `Enter` and
+`0` keys, so I made each of them into a big button.
 
 - **A** sits on four normal 1u switches.
 - **B** sits on two 1u switches plus one 2u switch with its stabilizer. The same part fits three
   times: over `+`, over `Enter`, and turned 90° clockwise over `0`.
 
-Only one of the switches under each big cap gets a key assigned, At the A button I removed the spring of the 
-bottom right key so the 4 big buttons have an equal feel when pushed. 
+Only one of the switches under each big cap gets a key assigned. On the A button I removed the spring of the
+bottom right key, so the 4 big buttons feel equal when pushed.
 
 <img src="img/idea.png" alt="Sketch on the bare numpad: one field A, three fields B" width="500">
 
 ## The print
 
-The printed plate, stems up 
+The printed plate, stems up:
 
 <img src="img/printed-stems.png" alt="Caps on the print bed, stems facing up" width="500">
 
 
-
-printed "letters"
+The printed "letters":
 
 <img src="img/printed-caps.png" alt="Caps turned over, white symbols on black" width="500">
 
-The square, circle and X look the same when turned by 90°, each of them can go in any of the three B places.
+The square, circle and X look the same when turned by 90°, so each of them can go in any of the three B places.
 The triangle belongs on A.
 
 ## 3D Print Files
