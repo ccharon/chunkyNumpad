@@ -3,7 +3,8 @@
 One big cap covers a field of 2 x 2 units; the two rows above get matching 1u caps.
 - A: four 1u switches (1x). B: two 1u switches and one 2u switch with stabilizer (3x: "+", Enter,
   and turned 90 degrees clockwise for the "0").
-- Only one switch per big cap gets a key assigned.
+- Only one switch per big cap gets a key assigned. Under A the spring of the bottom right switch was removed,
+  so that all four big keys feel equally heavy [TEST].
 
 ## Sources
 - [KSA] `ksa_profile_20260410.stp`, [PLATE] `Q0-Plus-Plate.dxf`, [Q0P] `Q0-Plus-US-Full-Model-20230105.stp`:
