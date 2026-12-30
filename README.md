@@ -1,39 +1,41 @@
 # Chunky Numpad
 
-Big, chunky, 3D-printed keycaps that turn a Keychron Q0 number pad into a game pad:
-four huge keys, eight small ones, twelve simple shapes.
+Creating a Macro Keyboard using my Keychron Q0 number pad.
 
-![The finished numpad](img/finished.png)
+The project is intended for an AI Agent that with the help of Python and Blender will create or modify the keys as needed.
+
+<img src="img/finished.png" alt="The finished numpad" width="500">
 
 ## The idea
 
-A numpad has more keys than a game needs, and all of them are small. So why not let one cap
-cover four units at once? The sketch on the bare switches shows that two cap types are enough:
+I did not like the key layout with the `+`, `Enter` and 
+`0` key, so i made them into big buttons each.
 
 - **A** sits on four normal 1u switches.
 - **B** sits on two 1u switches plus one 2u switch with its stabilizer. The same part fits three
   times: over `+`, over `Enter`, and turned 90° clockwise over `0`.
 
-Only one of the switches under each big cap gets a key assigned, the others just come along for the ride.
+Only one of the switches under each big cap gets a key assigned, At the A button I removed the spring of the 
+bottom right key so the 4 big buttons have an equal feel when pushed. 
 
 <img src="img/idea.png" alt="Sketch on the bare numpad: one field A, three fields B" width="500">
 
 ## The print
 
-All twelve caps print in one go, face down and without supports. The symbols are 0.6 mm deep inlays
-in a second colour, flush with the surface, so they cannot wear off like a sticker. The printed
-plate, stems up (the thing at the top is the prime tower of the colour change):
+The printed plate, stems up 
 
 <img src="img/printed-stems.png" alt="Caps on the print bed, stems facing up" width="500">
 
-Turned over, the texture of the build plate becomes the surface of the keys:
+
+
+printed "letters"
 
 <img src="img/printed-caps.png" alt="Caps turned over, white symbols on black" width="500">
 
-The square, circle and X look the same when turned by 90°, which is why they are on the B caps:
-each of them can go in any of the three B places. The triangle belongs on A.
+The square, circle and X look the same when turned by 90°, each of them can go in any of the three B places.
+The triangle belongs on A.
 
-## Print your own
+## 3D Print Files
 
 | File | Content |
 |---|---|
@@ -52,11 +54,11 @@ first layer. Made for a Bambu Lab P1S with 0.4 mm nozzle, AMS, textured PEI plat
 PLA Matte in Charcoal and Ivory White. For another printer, open the file in your slicer and
 keep the orientation.
 
-**Does it fit my numpad?** Tested on a Keychron Q0. Other numpads need the same layout, MX-style stems
+Tested on a Keychron Q0. Other numpads need the same layout, MX-style stems
 and 2u stabilizers; the 2u switches of Keychron boards are slightly off the grid, and cap B is
 tuned for that. See [SPEC.md](SPEC.md).
 
-## Build or change it
+## Modifications
 
 The caps are Python code, built by a headless Blender (Linux x64):
 
