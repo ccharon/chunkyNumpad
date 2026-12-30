@@ -1,0 +1,9 @@
+/out/
+/.tools/
+__pycache__/
+/result.json
+# camera originals carry GPS data: only re-encoded PNGs belong here
+*.jpg
+*.jpeg
+*.heic
+*.webp
